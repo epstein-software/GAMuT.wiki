@@ -1,5 +1,3 @@
-## GAMuT:  Gene Association with Multiple Traits
-
 ### Introduction
 In [Broadaway et al. (2016)](http://www.cell.com/ajhg/abstract/S0002-9297(16)00052-5),
 we created a test based on kernel distance-covariance methodology called GAMuT for gene-based association testing of rare variants with multiple phenotypes in a sample of unrelated subjects. The analyzed phenotypes can be either continuous or categorical in nature.  The method also allows for adjustment of covariates using adjusted residuals. 
